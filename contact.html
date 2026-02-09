@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | RS Signature Salon</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            background: var(--bg-light);
+            border: none;
+            border-radius: 0.75rem;
+            padding: 1rem 1.5rem;
+            font-family: inherit;
+            font-size: 0.875rem;
+            outline: none;
+            transition: ring 0.3s ease;
+        }
+
+        .contact-form input:focus,
+        .contact-form select:focus,
+        .contact-form textarea:focus {
+            box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+        }
+
+        .contact-method-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .contact-icon-box {
+            background: white;
+            padding: 1rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            color: var(--primary);
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                RS <span>SIGNATURE SALON</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="packages.html">Bridal Packages</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="contact.html" class="btn btn-primary"
+                    style="padding: 0.6rem 1.5rem; letter-spacing: 0.1em;">Book Now</a>
+            </div>
+
+            <div class="mobile-toggle">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div style="height: 100px;"></div>
+
+    <!-- Header -->
+    <section class="section-padding" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 5rem;">
+                <span
+                    style="color: var(--primary); text-transform: uppercase; letter-spacing: 0.3em; font-size: 0.75rem; font-weight: 700; display: block; margin-bottom: 1rem;">Get
+                    In Touch</span>
+                <h1 style="font-size: clamp(3rem, 7vw, 4.5rem); margin-bottom: 1.5rem;">Begin Your <span
+                        style="font-style: italic;">Journey</span></h1>
+                <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto; font-size: 1rem;">Visit our luxury
+                    salon in Karachi or book your digital consultation today.</p>
+            </div>
+
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 5rem;">
+                <!-- Info -->
+                <div>
+                    <div class="contact-method-card">
+                        <div class="contact-icon-box"><i data-lucide="map-pin"></i></div>
+                        <div>
+                            <h4
+                                style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; margin-bottom: 0.5rem; color: #333;">
+                                Our Sanctuary</h4>
+                            <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6;">
+                                Tariq road commercial market liberty signal<br>
+                                near Kanshees salon back of real jewelry<br>
+                                Karachi, Pakistan 74500
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method-card">
+                        <div class="contact-icon-box"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h4
+                                style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; margin-bottom: 0.5rem; color: #333;">
+                                Call to Reserve</h4>
+                            <p style="font-size: 0.875rem; color: var(--text-muted);">+92 327 3598482</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method-card">
+                        <div class="contact-icon-box"><i data-lucide="mail"></i></div>
+                        <div>
+                            <h4
+                                style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; margin-bottom: 0.5rem; color: #333;">
+                                Email Inquiries</h4>
+                            <p style="font-size: 0.875rem; color: var(--text-muted);">rssalon786@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-method-card">
+                        <div class="contact-icon-box"><i data-lucide="clock"></i></div>
+                        <div>
+                            <h4
+                                style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; margin-bottom: 0.5rem; color: #333;">
+                                Salon Hours</h4>
+                            <p style="font-size: 0.875rem; color: var(--text-muted); line-height: 1.6;">Tue - Sun: 11:00
+                                AM - 08:00 PM<br>Monday: Closed for Staff Training</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 4rem; padding-top: 3rem; border-top: 1px solid #ddd;">
+                        <h4
+                            style="font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: #999; margin-bottom: 1.5rem;">
+                            Follow Our Artistry</h4>
+                        <div class="flex" style="gap: 1.5rem;">
+                            <a href="#"
+                                style="color: #666; display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem;"><i
+                                    data-lucide="facebook"></i> /RSSignatureSalon</a>
+                            <a href="#"
+                                style="color: #666; display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem;"><i
+                                    data-lucide="instagram"></i> @RSSignature</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div
+                    style="background: white; padding: 3rem; border-radius: 2rem; box-shadow: 0 20px 40px rgba(0,0,0,0.05); border: 1px solid rgba(212,175,55,0.1);">
+                    <h3 style="font-size: 2rem; margin-bottom: 2rem;">Request an Appointment</h3>
+                    <form class="contact-form" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                            <div>
+                                <label
+                                    style="display: block; font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #999; margin-bottom: 0.5rem;">Full
+                                    Name</label>
+                                <input type="text" placeholder="Enter your name" required>
+                            </div>
+                            <div>
+                                <label
+                                    style="display: block; font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #999; margin-bottom: 0.5rem;">Phone
+                                    Number</label>
+                                <input type="tel" placeholder="+92 XXX XXXXXXX" required>
+                            </div>
+                        </div>
+                        <div>
+                            <label
+                                style="display: block; font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #999; margin-bottom: 0.5rem;">Service
+                                Category</label>
+                            <select>
+                                <option>Bridal Consultation</option>
+                                <option>Party Makeup</option>
+                                <option>Hair Styling / Treatment</option>
+                                <option>Skincare / Facial</option>
+                                <option>Mehndi</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label
+                                style="display: block; font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #999; margin-bottom: 0.5rem;">Preferred
+                                Date</label>
+                            <input type="date" required>
+                        </div>
+                        <div>
+                            <label
+                                style="display: block; font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #999; margin-bottom: 0.5rem;">Message
+                                (Optional)</label>
+                            <textarea rows="4" placeholder="Tell us about your event details..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary"
+                            style="width: 100%; padding: 1.25rem; font-size: 0.75rem; border-radius: 0.75rem; margin-top: 1rem;">Submit
+                            Reservation Request</button>
+                        <p
+                            style="text-align: center; color: #999; font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 1rem;">
+                            Our booking coordinator will call you back within 2-4 hours.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Placeholder -->
+    <section
+        style="height: 400px; background: #eee; display: flex; align-items: center; justify-content: center; color: #999; text-transform: uppercase; letter-spacing: 0.2em; font-weight: 700; text-align: center; padding: 2rem;">
+        <div>
+            Interactive Map Location<br>
+            Tariq Road, Karachi Lines, Karachi
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h2>RS SIGNATURE</h2>
+                    <p>Redefining luxury beauty in Pakistan. A legacy of bridal excellence and premium skincare
+                        traditions, passed through generations.</p>
+                    <div class="social-links">
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="packages.html">Bridal Packages</a></li>
+                        <li><a href="gallery.html">Portfolio Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links" style="pointer-events: none;">
+                        <li><a href="#">Bridal Transformations</a></li>
+                        <li><a href="#">Party & Social Makeup</a></li>
+                        <li><a href="#">High-End Skincare</a></li>
+                        <li><a href="#">Premium Hair Design</a></li>
+                        <li><a href="#">Traditional Mehndi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i data-lucide="map-pin"></i>
+                            Tariq road commercial market, Karachi, Pakistan
+                        </li>
+                        <li>
+                            <i data-lucide="phone"></i>
+                            +92 327 3598482
+                        </li>
+                        <li>
+                            <i data-lucide="mail"></i>
+                            rssalon786@gmail.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RS Signature Salon. All Rights Reserved. Crafted for Timeless Elegance.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fully Polished Floating WhatsApp Button -->
+    <a href="https://wa.me/923273598482" target="_blank" class="whatsapp-premium" aria-label="Chat with us on WhatsApp">
+        <div class="whatsapp-tooltip">Chat with us</div>
+        <div class="whatsapp-button-container">
+            <div class="whatsapp-pulse"></div>
+            <div class="whatsapp-icon-bg">
+                <svg viewBox="0 0 448 512" width="28" height="28" fill="currentColor">
+                    <path
+                        d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.6-2.8-23.6-8.7-45-27.8-16.6-14.8-27.8-33.2-31.1-38.8-3.2-5.6-.3-8.6 2.5-11.4 2.5-2.5 5.5-6.5 8.3-9.7 2.8-3.2 3.7-5.5 5.6-9.2 1.9-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.3 5.7 23.7 9.1 31.7 11.7 18.6 5.9 35.5 5.1 48.8 3.1 14.9-2.2 45.4-18.5 51.8-36.4 6.4-17.9 6.4-33.2 4.6-36.4-1.9-3.1-6.8-4.9-12.3-7.7z" />
+                </svg>
+            </div>
+        </div>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="main.js"></script>
+    <script>
+        // Simple Form Submission Placeholder
+        document.querySelector('.contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your request! Our team will contact you soon.');
+            e.target.reset();
+        });
+    </script>
+</body>
+
+</html>

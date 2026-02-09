@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bridal Packages | RS Signature Salon</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .package-card.featured {
+            border: 2px solid var(--primary);
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            z-index: 10;
+        }
+
+        .ai-consultant-card {
+            background: var(--bg-light);
+            padding: 3rem;
+            border-radius: 2rem;
+            border: 2px solid rgba(212, 175, 55, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                RS <span>SIGNATURE SALON</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="packages.html" class="active">Bridal Packages</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html" class="btn btn-primary"
+                    style="padding: 0.6rem 1.5rem; letter-spacing: 0.1em;">Book Now</a>
+            </div>
+
+            <div class="mobile-toggle">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div style="height: 100px;"></div>
+
+    <!-- Header -->
+    <section class="section-padding" style="background: white;">
+        <div class="container text-center">
+            <span
+                style="color: var(--primary); text-transform: uppercase; letter-spacing: 0.3em; font-size: 0.75rem; font-weight: 700; display: block; margin-bottom: 1rem;">Exclusivity
+                Personified</span>
+            <h1 style="font-size: clamp(3rem, 7vw, 4.5rem); margin-bottom: 1.5rem;">Luxury Bridal <span
+                    style="font-style: italic;">Packages</span></h1>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto; font-size: 1rem;">Selected services
+                bundled for your most special occasions. From pre-bridal prep to your grand entrance.</p>
+        </div>
+    </section>
+
+    <!-- Packages Grid -->
+    <section class="section-padding" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="grid"
+                style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2.5rem; align-items: stretch;">
+
+                <!-- Package 1 -->
+                <div class="package-card"
+                    style="background: white; padding: 3rem; border-radius: 2rem; border: 1px solid #eee; display: flex; flex-direction: column;">
+                    <h3 style="font-size: 2rem; margin-bottom: 0.5rem;">The Empress Glow</h3>
+                    <p
+                        style="color: var(--primary); text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.65rem; font-weight: 700; margin-bottom: 1.5rem;">
+                        Focusing on the main wedding day</p>
+                    <div style="font-size: 2.5rem; font-weight: 700; margin-bottom: 2rem;" class="serif">Rs. 65,000
+                    </div>
+                    <ul style="flex-grow: 1; margin-bottom: 2.5rem; display: flex; flex-direction: column; gap: 1rem;">
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Baraat Signature Bridal</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Pre-Bridal Gold Facial</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Full Body Waxing & Polishing</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Signature Hair Styling</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Exclusive Jewelry Consultation</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-border-gold"
+                        style="text-align: center; border-radius: 0.75rem;">Book Package</a>
+                </div>
+
+                <!-- Package 2 (Featured) -->
+                <div class="package-card featured"
+                    style="background: white; padding: 3rem; border-radius: 2rem; position: relative; display: flex; flex-direction: column;">
+                    <div
+                        style="position: absolute; top: -1rem; left: 50%; transform: translateX(-50%); background: var(--primary); color: white; padding: 0.4rem 1.5rem; border-radius: 2rem; font-size: 0.6rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; white-space: nowrap;">
+                        Most Preferred</div>
+                    <h3 style="font-size: 2rem; margin-bottom: 0.5rem;">The Royal Heritage</h3>
+                    <p
+                        style="color: var(--primary); text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.65rem; font-weight: 700; margin-bottom: 1.5rem;">
+                        The complete 3-day luxury experience</p>
+                    <div style="font-size: 2.5rem; font-weight: 700; margin-bottom: 2rem;" class="serif">Rs. 110,000
+                    </div>
+                    <ul style="flex-grow: 1; margin-bottom: 2.5rem; display: flex; flex-direction: column; gap: 1rem;">
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Mehndi/Mayun Signature Look</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Baraat Signature Bridal</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Valima Signature Bridal</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Pre-Bridal Full Body Spa</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i> 3
+                            Signature Facials</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Luxury Hair Treatments</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary"
+                        style="text-align: center; border-radius: 0.75rem;">Book Package</a>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="package-card"
+                    style="background: white; padding: 3rem; border-radius: 2rem; border: 1px solid #eee; display: flex; flex-direction: column;">
+                    <h3 style="font-size: 2rem; margin-bottom: 0.5rem;">The Modern Muse</h3>
+                    <p
+                        style="color: var(--primary); text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.65rem; font-weight: 700; margin-bottom: 1.5rem;">
+                        Chic, contemporary bridal beauty</p>
+                    <div style="font-size: 2.5rem; font-weight: 700; margin-bottom: 2rem;" class="serif">Rs. 50,000
+                    </div>
+                    <ul style="flex-grow: 1; margin-bottom: 2.5rem; display: flex; flex-direction: column; gap: 1rem;">
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Valima Signature Look</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            HydraFacial Treatment</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Acrylic Nails & Pedicure</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Signature Blow-dry</li>
+                        <li style="display: flex; gap: 0.75rem; font-size: 0.875rem; color: #555;"><i
+                                data-lucide="check" style="color: var(--primary); width: 18px; flex-shrink: 0;"></i>
+                            Day-of Skin Prep</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-border-gold"
+                        style="text-align: center; border-radius: 0.75rem;">Book Package</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Consultant Section -->
+    <section class="section-padding" style="background: white;">
+        <div class="container">
+            <div class="ai-consultant-card">
+                <div style="max-width: 800px; margin: 0 auto;">
+                    <div class="text-center" style="margin-bottom: 3rem;">
+                        <div
+                            style="background: var(--primary); color: white; width: 4rem; height: 4rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem; box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);">
+                            <i data-lucide="wand-2" style="width: 24px; height: 24px;"></i>
+                        </div>
+                        <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">AI Bridal <span
+                                style="font-style: italic;">Muse</span></h2>
+                        <p style="color: var(--text-muted); font-size: 0.875rem;">Get personalized luxury
+                            recommendations for your wedding look.</p>
+                    </div>
+
+                    <div class="grid"
+                        style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
+                        <div>
+                            <label
+                                style="display: block; font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #999; margin-bottom: 0.5rem;">Outfit
+                                Color</label>
+                            <input type="text" id="outfit-color" placeholder="e.g. Maroon & Gold"
+                                style="width: 100%; padding: 0.875rem 1.25rem; border: 1px solid #ddd; border-radius: 0.75rem; font-family: inherit; font-size: 0.875rem;">
+                        </div>
+                        <div>
+                            <label
+                                style="display: block; font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #999; margin-bottom: 0.5rem;">Style</label>
+                            <select id="outfit-style"
+                                style="width: 100%; padding: 0.875rem 1.25rem; border: 1px solid #ddd; border-radius: 0.75rem; font-family: inherit; font-size: 0.875rem; appearance: none; background: white url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpolyline%20points%3D%226%209%2012%2015%2018%209%22%3E%3C%2Fpolyline%3E%3C%2Fsvg%3E') no-repeat right 1rem center; background-size: 1rem;">
+                                <option>Lehenga</option>
+                                <option>Saree</option>
+                                <option>Gharara</option>
+                                <option>Sharara</option>
+                                <option>Maxi Gown</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label
+                                style="display: block; font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #999; margin-bottom: 0.5rem;">Event</label>
+                            <select id="event-type"
+                                style="width: 100%; padding: 0.875rem 1.25rem; border: 1px solid #ddd; border-radius: 0.75rem; font-family: inherit; font-size: 0.875rem; appearance: none; background: white url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpolyline%20points%3D%226%209%2012%2015%2018%209%22%3E%3C%2Fpolyline%3E%3C%2Fsvg%3E') no-repeat right 1rem center; background-size: 1rem;">
+                                <option>Baraat</option>
+                                <option>Valima</option>
+                                <option>Nikah</option>
+                                <option>Engagement</option>
+                                <option>Mehndi</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button id="generate-btn" class="btn btn-primary"
+                        style="width: 100%; padding: 1.25rem; border-radius: 0.75rem; background: #1a1a1a; display: flex; align-items: center; justify-content: center; gap: 0.75rem;">
+                        <i data-lucide="sparkles" style="width: 18px;"></i> Generate My Signature Look
+                    </button>
+
+                    <div id="ai-result"
+                        style="display: none; margin-top: 3rem; background: white; padding: 2.5rem; border-radius: 1.5rem; border: 1px solid rgba(212,175,55,0.2); box-shadow: 0 10px 30px rgba(0,0,0,0.05); animation: fadeInUp 0.5s ease;">
+                        <h4
+                            style="color: var(--primary); font-size: 1.25rem; margin-bottom: 2rem; display: flex; align-items: center; gap: 0.75rem;">
+                            <i data-lucide="sparkles" style="width: 20px;"></i> Your Personalized Recommendation
+                        </h4>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div>
+                                <h5
+                                    style="font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: #999; margin-bottom: 0.5rem;">
+                                    Makeup Palette</h5>
+                                <p id="makeup-advice" style="font-size: 0.875rem; color: #444; line-height: 1.6;"></p>
+                            </div>
+                            <div>
+                                <h5
+                                    style="font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: #999; margin-bottom: 0.5rem;">
+                                    Hair Styling</h5>
+                                <p id="hair-advice" style="font-size: 0.875rem; color: #444; line-height: 1.6;"></p>
+                            </div>
+                            <div>
+                                <h5
+                                    style="font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: #999; margin-bottom: 0.5rem;">
+                                    Skin Preparation</h5>
+                                <p id="skin-advice" style="font-size: 0.875rem; color: #444; line-height: 1.6;"></p>
+                            </div>
+                            <div style="padding-top: 1.5rem; border-top: 1px solid #eee; font-style: italic; color: var(--primary); font-size: 0.875rem;"
+                                id="closing-statement"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h2>RS SIGNATURE</h2>
+                    <p>Redefining luxury beauty in Pakistan. A legacy of bridal excellence and premium skincare
+                        traditions, passed through generations.</p>
+                    <div class="social-links">
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="packages.html">Bridal Packages</a></li>
+                        <li><a href="gallery.html">Portfolio Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links" style="pointer-events: none;">
+                        <li><a href="#">Bridal Transformations</a></li>
+                        <li><a href="#">Party & Social Makeup</a></li>
+                        <li><a href="#">High-End Skincare</a></li>
+                        <li><a href="#">Premium Hair Design</a></li>
+                        <li><a href="#">Traditional Mehndi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i data-lucide="map-pin"></i>
+                            Tariq road commercial market, Karachi, Pakistan
+                        </li>
+                        <li>
+                            <i data-lucide="phone"></i>
+                            +92 327 3598482
+                        </li>
+                        <li>
+                            <i data-lucide="mail"></i>
+                            rssalon786@gmail.com
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RS Signature Salon. All Rights Reserved. Crafted for Timeless Elegance.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fully Polished Floating WhatsApp Button -->
+    <a href="https://wa.me/923273598482" target="_blank" class="whatsapp-premium" aria-label="Chat with us on WhatsApp">
+        <div class="whatsapp-tooltip">Chat with us</div>
+        <div class="whatsapp-button-container">
+            <div class="whatsapp-pulse"></div>
+            <div class="whatsapp-icon-bg">
+                <svg viewBox="0 0 448 512" width="28" height="28" fill="currentColor">
+                    <path
+                        d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-5.6-2.8-23.6-8.7-45-27.8-16.6-14.8-27.8-33.2-31.1-38.8-3.2-5.6-.3-8.6 2.5-11.4 2.5-2.5 5.5-6.5 8.3-9.7 2.8-3.2 3.7-5.5 5.6-9.2 1.9-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 13.3 5.7 23.7 9.1 31.7 11.7 18.6 5.9 35.5 5.1 48.8 3.1 14.9-2.2 45.4-18.5 51.8-36.4 6.4-17.9 6.4-33.2 4.6-36.4-1.9-3.1-6.8-4.9-12.3-7.7z" />
+                </svg>
+            </div>
+        </div>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="main.js"></script>
+    <script>
+        // Simulated AI Logic
+        const generateBtn = document.getElementById('generate-btn');
+        const aiResult = document.getElementById('ai-result');
+        const outfitColorInput = document.getElementById('outfit-color');
+        const outfitStyleSelect = document.getElementById('outfit-style');
+        const eventTypeSelect = document.getElementById('event-type');
+
+        const makeupAdvice = document.getElementById('makeup-advice');
+        const hairAdvice = document.getElementById('hair-advice');
+        const skinAdvice = document.getElementById('skin-advice');
+        const closingStatement = document.getElementById('closing-statement');
+
+        generateBtn.addEventListener('click', () => {
+            const color = outfitColorInput.value || 'Red';
+            const style = outfitStyleSelect.value;
+            const event = eventTypeSelect.value;
+
+            generateBtn.innerHTML = '<i data-lucide="loader-2" class="animate-spin" style="width:18px"></i> Processing...';
+            lucide.createIcons();
+
+            setTimeout(() => {
+                aiResult.style.display = 'block';
+                generateBtn.innerHTML = '<i data-lucide="sparkles" style="width: 18px;"></i> Generate My Signature Look';
+                window.scrollTo({ top: aiResult.offsetTop - 150, behavior: 'smooth' });
+
+                // Deterministic Mock Responses based on color
+                const lowerColor = color.toLowerCase();
+                if (lowerColor.includes('red') || lowerColor.includes('maroon')) {
+                    makeupAdvice.innerText = "For your " + color + " ensemble, we recommend a classic royal bridal look. Think rich ruby red lips, gold-infused smokey eyes with sharp winged liner, and a flawless velvet matte finish to complement your " + style + ".";
+                    hairAdvice.innerText = "A sleek, low traditional bun adorned with fresh red roses or a gold matha patti would look spectacular for your " + event + ".";
+                } else if (lowerColor.includes('pink') || lowerColor.includes('pastel')) {
+                    makeupAdvice.innerText = "A sophisticated dewy 'Valima Glow' is perfect for " + color + ". Use dusty rose blush, champagne shimmer on the lids, and a soft petal-pink ombre lip.";
+                    hairAdvice.innerText = "Opt for loose ethereal waves or a textured braided crown to maintain the soft, modern aesthetic of your " + style + ".";
+                } else if (lowerColor.includes('green') || lowerColor.includes('emerald')) {
+                    makeupAdvice.innerText = "Emerald tones call for antique gold eyes with forest green accents as liner. Pair this with a neutral terracotta lip to balance the richness.";
+                    hairAdvice.innerText = "A side-swept traditional braid with gold gotas or a high-volume traditional updo would be perfect.";
+                } else {
+                    makeupAdvice.innerText = "We recommend a signature 'Ethereal Bronze' look. Warm copper tones on the eyes, a subtle 'lit-from-within' highlight, and a classic nude-brown lip that elevates the " + color + " tones of your outfit.";
+                    hairAdvice.innerText = "A classic half-up, half-down style with vintage curls would beautifully complement your " + style + " for the " + event + ".";
+                }
+
+                skinAdvice.innerText = "Prepare with our Signature Hydra-Glow treatment 3 days before your " + event + ". Stay hydrated and use a silk pillowcase to maintain skin moisture.";
+                closingStatement.innerText = "We can't wait to create this masterpiece for you at RS Signature Salon.";
+
+                lucide.createIcons();
+            }, 1000);
+        });
+    </script>
+</body>
+
+</html>
